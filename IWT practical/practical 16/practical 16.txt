@@ -1,0 +1,20 @@
+File: ques16.html
+Title: Experiment 16 - CSS Pseudo-Classes & Pseudo-Elements
+Topic: Dynamic State Styling (:hover, :active, :focus) and Generated Content (::before, ::after, ::first-letter)
+
+1. Objective
+To demonstrate CSS pseudo-classes for interactive/structural states and pseudo-elements for styling specific parts of text or inserting decorative content.
+
+2. Key HTML & CSS Concepts Used
+- Pseudo-Elements:
+  - h2::before & h2::after: Prepends a star symbol ("★ ") and appends " [NEW]" to the heading.
+  - p::first-letter: Creates a large, bold crimson drop-cap on the introductory paragraph.
+  - li::before & li:last-child::after: Adds checkmarks ("✔ ") before list items and appends " (Urgent)" to the final item.
+- Structural Pseudo-Classes: :first-child bolds the first notice; :last-child targets the final notice.
+- Interactive Pseudo-Classes: .btn:hover changes background color, .btn:active scales the button down (scale(0.96)) on click, and input:focus highlights the active text box in light yellow.
+
+3. Code Walkthrough
+- Displays a centered .notice-box containing a decorated heading, drop-cap paragraph, 3-item notice list, focus-reactive input field, and interactive button.
+
+4. Output Summary
+Demonstrates visual and interactive state changes using pure CSS without any JavaScript.

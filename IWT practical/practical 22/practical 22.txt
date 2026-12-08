@@ -1,0 +1,21 @@
+File: index.html
+Title: Chitkara Event Portal - GitHub Pages Deployment
+Topic: Static Website Deployment & Optimization (GitHub Pages)
+
+1. Objective
+To build, optimize, and deploy a fast, responsive static webpage ("Chitkara University Tech Fest 2026") suitable for public hosting on GitHub Pages.
+
+2. Key HTML & CSS Concepts Used
+- Document Metadata: Uses <!DOCTYPE html>, <html lang="en">, UTF-8 charset, viewport meta tag for mobile scaling, and <meta name="description"> for SEO.
+- Semantic Layout: Organizes the page cleanly into <header>, <main>, and <footer> landmarks.
+- CSS Reset & Box Model: Applies *{box-sizing:border-box; margin:0; padding:0} for predictable sizing across browsers.
+- Performance Optimization: Uses WebP image format (&fm=webp), explicit width="450" and height="220" attributes to prevent Cumulative Layout Shift (CLS), and loading="lazy" to defer off-screen image loading.
+
+3. Code Walkthrough
+- <head>: Sets page title, SEO description, responsive viewport, and embedded minified CSS styling with Chitkara's crimson header theme (#b71c1c).
+- <header>: Displays the main event heading and GitHub Pages hosting subtitle.
+- <main>: Renders a centered white card container (max-width: 700px) with an event banner image and deployment confirmation text.
+- <footer>: Displays copyright and course details (B.E. CSE).
+
+4. Output Summary
+Renders a centered, mobile-responsive event portal webpage ready to be served live via GitHub Pages.

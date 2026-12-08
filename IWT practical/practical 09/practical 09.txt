@@ -1,0 +1,19 @@
+File: ques9.html
+Title: Experiment 9 - Student Portal - Chitkara University
+Topic: UI/UX Design Principles & Visual Hierarchy
+
+1. Objective
+To build a clean, user-friendly Student Portal applying UI/UX principles such as visual hierarchy, consistent color branding, clear feedback banners, and structured form layout.
+
+2. Key HTML & CSS Concepts Used
+- Visual Hierarchy & Contrast: Uses a bold crimson header (#b71c1c), dark navigation bar (#222), soft page background (#f4f6f9), and white content cards with subtle borders.
+- User Feedback Banner (.feedback): Highlights system status ("active registration and 75%+ attendance") with a green accent border and high-contrast text.
+- Card-Based Grouping: Separates Academic Overview, Attendance Summary, and Support Ticket into distinct <section> cards within a centered 800px container.
+- Interactive Affordances: Includes hover states on navigation links and submit buttons, plus full-width padded form inputs for usability.
+
+3. Code Walkthrough
+- Header & Nav: Welcomes "Nihal Agarwal" and provides links to #dashboard, #attendance, and #query.
+- Main Container: Displays the green status alert, course/attendance summaries, and a required support ticket form.
+
+4. Output Summary
+Displays a well-proportioned, intuitive student portal interface demonstrating core UI/UX layout and feedback principles.

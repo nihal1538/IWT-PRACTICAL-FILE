@@ -1,0 +1,18 @@
+File: ques23.html
+Title: Experiment 23 - Chitkara Event Portal - Updated & Maintained
+Topic: Website Maintenance, Content Updates, Security Attributes & Accessibility Verification
+
+1. Objective
+To demonstrate post-deployment website maintenance by updating event schedules, securing external links, and verifying HTML/CSS validity and accessibility.
+
+2. Key HTML & CSS Concepts Used
+- Updated Content & Status Banner: Adds a green live-status notice (role="status") announcing the shifted hackathon date (15th December 2026) and venue (Turing Block).
+- Link Security (rel="noopener"): Protects external target="_blank" links against tabnabbing vulnerabilities.
+- Accessibility & Contrast: High-contrast color palette (#111111 on #ffffff, #1b5e20 on #e8f5e9), aria-label on <nav>, descriptive image alt text, and visible orange focus outlines.
+- Repository Integration: Links directly to the source GitHub repository (github.com/nihal1538/IWT-Practical-File).
+
+3. Code Walkthrough
+- Updates the portal header, navigation bar, event banner image, schedule announcement box, verification summary, and GitHub repository button.
+
+4. Output Summary
+Represents a maintained, audited production webpage ready for continuous updates via GitHub Pages.

@@ -1,0 +1,19 @@
+File: ques19.html
+Title: Experiment 19 - Student Portal (Bootstrap)
+Topic: Bootstrap 5 Components (Navbar, Cards, Forms, Buttons & JS Bundle)
+
+1. Objective
+To build a full-featured, mobile-responsive Student Portal using Bootstrap 5 UI components and interactive collapse navigation.
+
+2. Key HTML & Bootstrap Concepts Used
+- Responsive Navbar (.navbar.navbar-expand-md.navbar-dark.bg-danger): Includes a brand title, mobile hamburger toggler (.navbar-toggler), and collapsible navigation menu (#navMenu).
+- Bootstrap Cards (.card.shadow-sm.h-100): Displays two equal-height side-by-side cards (.col-md-6) with dark headers (.card-header.bg-dark).
+- Bootstrap Form Controls: Uses .form-label, .form-control, and .btn.btn-danger inside the "Raise a Query" card.
+- Bootstrap JS Bundle: Includes bootstrap.bundle.min.js at the bottom of <body> to power the mobile navbar toggle.
+
+3. Code Walkthrough
+- Top Navbar provides links to Dashboard, Courses, and Support.
+- Main Container displays Student Profile ("Nihal Agarwal", 85% attendance) on the left and a support query form on the right.
+
+4. Output Summary
+Renders a polished, responsive Bootstrap 5 student dashboard with collapsible mobile navigation and interactive cards.

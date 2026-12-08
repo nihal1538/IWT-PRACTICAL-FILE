@@ -1,0 +1,19 @@
+File: ques6.html
+Title: Experiment 6 - Student Registration Portal
+Topic: HTML Form Controls and Input Types
+
+1. Objective
+To build a student registration form demonstrating standard HTML form input controls and submission/reset actions.
+
+2. Key HTML Concepts Used
+- <form action="#" method="POST">: Wraps all user input fields for form submission.
+- <label for="...">: Associates text labels with form controls via matching id attributes.
+- Input Controls: Text field (<input type="text">), masked password field (<input type="password">), mutually exclusive radio buttons (<input type="radio" name="gender">), multi-select checkboxes (<input type="checkbox" name="skills">), dropdown menu (<select> with <option>), and multi-line <textarea>.
+- Form Buttons: <button type="submit"> and <button type="reset">.
+
+3. Code Walkthrough
+- Collects Full Name, Password, Gender (Male/Female), Skills (HTML/C Programming), Branch (CSE/ECE/ME), and Address.
+- Provides Register and Reset buttons at the bottom of the form.
+
+4. Output Summary
+Renders a complete interactive HTML registration form covering all fundamental input types.

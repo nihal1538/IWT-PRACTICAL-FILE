@@ -1,0 +1,21 @@
+File: ques12.html
+Title: Experiment 12 - CSS Selectors, Specificity & Inheritance
+Topic: CSS Selector Types, Specificity Hierarchy, and Property Inheritance
+
+1. Objective
+To illustrate how CSS inheritance works and how selector specificity determines which style rule wins when multiple rules target the same element.
+
+2. Key HTML & CSS Concepts Used
+- Inheritance: font-family: Arial and color: #333333 set on <body> are automatically inherited by child elements unless overridden.
+- Specificity Hierarchy:
+  1. Element Selector (p -> blue): Specificity (0,0,1).
+  2. Class Selector (.bio -> green): Specificity (0,1,0), overrides p.
+  3. ID Selector (#special-note -> darkred, bold): Specificity (1,0,0), overrides both .bio and p.
+- Attribute Selector (a[target="_blank"]): Styles external links in purple without underlines.
+- Combined Selectors: Uses descendant selector (.profile-card h2) and grouping selector (h1, h3).
+
+3. Code Walkthrough
+- Renders a .profile-card where successive paragraphs demonstrate inheritance, element styling, class override, ID override, and attribute-based link styling.
+
+4. Output Summary
+Provides a clear visual proof of CSS cascade, inheritance, and specificity rules on a student profile card.

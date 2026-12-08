@@ -1,0 +1,17 @@
+File: ques18.html
+Title: Experiment 18 - Bootstrap Grid & Utilities
+Topic: Bootstrap 5 Responsive 12-Column Grid System & Utility Classes
+
+1. Objective
+To demonstrate rapid responsive layout construction using the Bootstrap 5 CDN, its 12-column grid system, and built-in spacing/color utility classes.
+
+2. Key HTML & Bootstrap Concepts Used
+- Bootstrap 5 CDN: Loads bootstrap.min.css in the <head>.
+- Grid System: Uses .container, .row.g-3 (with gutter spacing), and three .col-md-4 columns (each spanning 4 of 12 columns on medium+ screens and stacking to full width on mobile).
+- Utility Classes: Uses bg-light, p-4, text-center, text-danger, fw-bold, mb-4, p-3, bg-white, border, and rounded to style elements without writing custom CSS.
+
+3. Code Walkthrough
+- Creates a centered Bootstrap container with a red bold heading and a 3-column row of equal-width boxes ("Column 1", "Column 2", "Column 3").
+
+4. Output Summary
+Displays a responsive 3-column grid on desktop/tablet screens that automatically stacks vertically on narrow mobile viewports.

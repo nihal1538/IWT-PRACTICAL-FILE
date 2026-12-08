@@ -1,0 +1,18 @@
+File: ques21.html
+Title: Experiment 21 - Cross-Browser & Performance Optimization
+Topic: Vendor Prefixes, Critical CSS Minification, WebP Images & Lazy Loading
+
+1. Objective
+To optimize a webpage for cross-browser compatibility and fast page-load performance (Core Web Vitals).
+
+2. Key HTML & CSS Concepts Used
+- Minified Critical CSS: Inlines compressed CSS in <head> to eliminate render-blocking external stylesheet requests.
+- Cross-Browser Vendor Prefixes: Uses -webkit-backdrop-filter alongside backdrop-filter, -webkit-user-select alongside user-select, and display: -webkit-flex alongside display: flex.
+- Responsive Image Fallbacks (<picture>): Serves lightweight WebP images (<source type="image/webp">) with a JPEG <img> fallback, reducing file size by ~35%.
+- CLS & Bandwidth Optimization: Adds explicit width="400" height="170" attributes to prevent Cumulative Layout Shift, loading="lazy" on images, and preload="none" with a poster image on <video>.
+
+3. Code Walkthrough
+- Header displays a frosted-glass badge; main grid renders three optimized cards (24-Hour Hackathon, Robotics Expo, and Event Teaser video).
+
+4. Output Summary
+Demonstrates production-grade front-end performance and cross-browser compatibility techniques in a single self-contained page.

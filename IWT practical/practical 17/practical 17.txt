@@ -1,0 +1,21 @@
+File: ques17.html
+Title: Experiment 17 - CSS Transforms, Transitions & Keyframe Animations
+Topic: 2D Transforms, Smooth Transitions, and @keyframes Animations
+
+1. Objective
+To create an interactive showcase card ("Campus Tech Showcase 2026") utilizing CSS keyframe animations, hover transitions, and 2D transform functions.
+
+2. Key HTML & CSS Concepts Used
+- @keyframes Animations:
+  - slideDown: Animates the <h1> heading from opacity: 0 and translateY(-25px) into view on page load.
+  - pulse: Continuously scales the "Live Registrations Open" badge between scale(1) and scale(1.08) infinitely.
+- CSS Transitions & 2D Transforms:
+  - .card:hover: Smoothly lifts the card upward (translateY(-10px)) and adds a soft drop shadow over 0.3s.
+  - .card:hover .img-box img: Zooms and tilts the image (scale(1.1) rotate(2deg)) inside an overflow: hidden wrapper.
+  - .btn:hover: Transitions button color and scales it up (scale(1.06)).
+
+3. Code Walkthrough
+- Combines load-time animation on the title, continuous pulse on the badge, and multi-layered hover transforms on the workshop card.
+
+4. Output Summary
+Produces a dynamic, animated event card with smooth hardware-accelerated hover effects.

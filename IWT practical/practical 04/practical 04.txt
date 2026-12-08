@@ -1,0 +1,20 @@
+File: ques4.html
+Title: Experiment 4 - Course Information - B.E. CSE
+Topic: Ordered, Unordered & Nested Lists, HTML Tables, and Anchor Navigation
+
+1. Objective
+To present academic course information using nested HTML lists, structured tables, and internal/external hyperlinks.
+
+2. Key HTML Concepts Used
+- Nested Lists (<ol> and <ul>): Combines an ordered list of subjects with nested unordered sub-lists of syllabus topics.
+- HTML Table (<table>): Uses <tr>, <th>, and <td> with border="1" and cellpadding="5" to display a weekly lab schedule.
+- Anchor Navigation: Uses fragment identifiers (#subjects, #schedule, #resources, #top) for same-page jumping alongside an external link.
+
+3. Code Walkthrough
+- Navigation Bar: Links directly to the three main sections of the page.
+- Section 1 (Lists): Lists "Introduction to Web Technologies (26CSE0106)" and "Programming in C" with nested bullet points.
+- Section 2 (Table): Displays Day, Subject, and Time columns for Monday and Wednesday labs.
+- Section 3 (Links): Links to Chitkara University and a "Back to Top" anchor.
+
+4. Output Summary
+Renders an organized academic course page combining hierarchical lists, a bordered timetable, and quick-jump navigation links.

@@ -1,0 +1,19 @@
+File: ques15.html
+Title: Experiment 15 - Responsive News Portal
+Topic: Mobile-First Responsive Design, CSS Grid, Media Queries & Relative Units
+
+1. Objective
+To develop a responsive news portal ("The Daily Campus Chronicle") using a mobile-first workflow, relative units, CSS Grid, and media query breakpoints.
+
+2. Key HTML & CSS Concepts Used
+- Relative & Viewport Units: Uses rem for typography/padding (based on root html { font-size: 16px }) and vh/vw for fluid header height, container width (90vw), and image heights (22vh).
+- Mobile-First CSS Grid (.news-grid): Defaults to a single-column layout (grid-template-columns: 1fr) for mobile screens.
+- Media Query Breakpoints:
+  - @media (min-width: 600px): Expands grid to 2 equal columns for tablets.
+  - @media (min-width: 992px): Expands grid to 3 equal columns and scales header font size for desktops.
+
+3. Code Walkthrough
+- Renders a crimson banner header, navigation bar, and three news article cards (Tech Fest 2026, AI & Cloud Computing Lab, Inter-University Sports Meet).
+
+4. Output Summary
+Adapts seamlessly from 1 column on phones to 2 columns on tablets and 3 columns on desktop monitors.

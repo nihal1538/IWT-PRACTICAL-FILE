@@ -1,0 +1,19 @@
+File: ques8.html
+Title: Experiment 8 - Introduction to Web Technologies (26CSE0106)
+Topic: Search Engine Optimization (SEO) Meta Tags & Semantic Structure
+
+1. Objective
+To design a course webpage optimized for search engine indexing and ranking using proper <head> metadata and semantic HTML5 tags.
+
+2. Key HTML Concepts Used
+- SEO Meta Tags: Includes <meta name="description"> for search snippet summaries, <meta name="keywords"> for topic indexing, <meta name="author">, and <meta name="viewport"> for mobile-friendliness.
+- Descriptive <title>: Uses a keyword-rich, structured page title ("Introduction to Web Technologies (26CSE0106) | Chitkara University").
+- Favicon: Links a site icon via <link rel="icon">.
+- Semantic Hierarchy: Uses a single descriptive <h1>, structured <nav>, <main>, <section>, <article>, and <footer> so search crawlers understand content importance.
+
+3. Code Walkthrough
+- <head>: Configures character encoding, mobile viewport, SEO description/keywords/author, page title, and favicon.
+- <body>: Presents the course header, section navigation, Course Overview, Syllabus Modules list, and footer.
+
+4. Output Summary
+Renders a cleanly structured course landing page configured with essential on-page SEO metadata.

@@ -1,0 +1,20 @@
+File: ques2.html
+Title: Experiment 2 - My Personal Profile
+Topic: Basic HTML5 Document Structure, Headings, Text Formatting & Links
+
+1. Objective
+To create a personal profile webpage using core HTML5 structural tags, text formatting elements, and hyperlinks without CSS or JavaScript.
+
+2. Key HTML Concepts Used
+- Document Boilerplate: <!DOCTYPE html>, <html lang="en">, <head>, <meta charset="UTF-8">, <title>, and <body>.
+- Headings & Dividers: Uses <h1>, <h2>, <h3> for content hierarchy and <hr> for thematic horizontal breaks.
+- Text Formatting Tags: Demonstrates <b>, <strong>, <i>, <em>, <u>, <mark>, <sup> (12th), <sub> (H2O), <del>, <ins>, and <small>.
+- Hyperlinks: Uses external link (<a href="https://www.chitkara.edu.in" target="_blank">) and email link (<a href="mailto:...">).
+
+3. Code Walkthrough
+- Top Header: Displays student name ("Nihal Agarwal") and program ("B.E. Computer Science Student").
+- About Me & Education: Introduces academic background (Doon Heritage School, Chitkara University Batch 2026) while showcasing inline formatting tags.
+- My Links & Footer: Provides clickable college and email links followed by a footer note.
+
+4. Output Summary
+Produces a clean, structured plain-HTML personal profile page demonstrating standard text-level semantics and links.

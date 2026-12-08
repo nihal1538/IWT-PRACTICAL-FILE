@@ -1,0 +1,17 @@
+File: ques14.html
+Title: Experiment 14 - Responsive Food Menu (CSS Flexbox)
+Topic: One-Dimensional Responsive Layouts with CSS Flexbox
+
+1. Objective
+To build a responsive cafeteria food menu where cards wrap and align evenly across screen sizes using CSS Flexbox.
+
+2. Key HTML & CSS Concepts Used
+- Flex Container (.menu-container): Uses display: flex, flex-direction: row, flex-wrap: wrap, justify-content: center, align-items: stretch, and gap: 20px.
+- Flexible Items (.menu-card): Uses flex: 1 1 250px so cards grow/shrink smoothly and wrap onto new rows when viewport width drops below 250px per card.
+- Nested Flexbox Column: Applies display: flex; flex-direction: column; justify-content: space-between inside each card so prices and "Order Now" buttons align horizontally at the bottom regardless of text length.
+
+3. Code Walkthrough
+- Displays three cafeteria menu cards ("Classic Veg Burger" at ₹80, "Margherita Pizza" at ₹199, and "Iced Cold Coffee" at ₹70) with cover-cropped images and action buttons.
+
+4. Output Summary
+Renders a responsive 3-card food menu that automatically wraps into 2 or 1 columns on smaller screens while keeping card heights uniform.

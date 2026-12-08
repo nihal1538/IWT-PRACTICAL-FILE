@@ -1,0 +1,19 @@
+File: ques7.html
+Title: Experiment 7 - Validated Student Registration Form
+Topic: Built-in HTML5 Client-Side Form Validation
+
+1. Objective
+To enforce data integrity on a student registration form using native HTML5 validation attributes without JavaScript.
+
+2. Key HTML Concepts Used
+- required: Prevents form submission if mandatory fields are left blank (used across text, email, number, password, radio, select, and checkbox inputs).
+- minlength & maxlength: Restricts character length (e.g., Full Name between 3 and 30 characters; Password minimum 6 characters).
+- type="email" & type="number": Validates email format automatically and enforces numeric bounds (min="17" max="25" for age).
+- pattern="[0-9]{10}" & title: Uses regular expressions to require an exact 10-digit roll number with a custom tooltip hint.
+- placeholder: Displays example input hints inside fields.
+
+3. Code Walkthrough
+- Validates Full Name, College Email, 10-digit Roll Number, Age (17-25), Password (6+ chars), Gender selection, Branch dropdown, and confirmation checkbox before allowing submission.
+
+4. Output Summary
+Produces a self-validating HTML5 form where the browser blocks invalid entries and displays native error prompts.

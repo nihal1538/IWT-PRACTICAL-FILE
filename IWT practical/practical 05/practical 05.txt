@@ -1,0 +1,20 @@
+File: ques5.html
+Title: Experiment 5 - College Tech Fest 2026
+Topic: HTML5 Multimedia Elements (Image, Audio, and Video)
+
+1. Objective
+To embed and configure native multimedia elements—images, audio players, and video players—in an HTML5 webpage.
+
+2. Key HTML Concepts Used
+- <img>: Embeds an event banner with src, descriptive alt text, and explicit width and height attributes.
+- <audio controls>: Embeds an audio player with playback controls and a <source type="audio/mpeg"> child element plus fallback text.
+- <video controls muted>: Embeds a 400x240 video player with playback controls, muted startup, and <source type="video/mp4">.
+
+3. Code Walkthrough
+- Page Header: Introduces "Chitkara Tech Fest 2026" with an <h1> heading and <hr> divider.
+- Section 1: Renders a 500x250 banner image.
+- Section 2: Provides an interactive MP3 audio player for the event theme.
+- Section 3: Provides an interactive MP4 promo video player.
+
+4. Output Summary
+Displays an event webpage capable of rendering static visuals alongside native browser-controlled audio and video playback.

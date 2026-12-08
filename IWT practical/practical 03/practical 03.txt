@@ -1,0 +1,21 @@
+File: ques3.html
+Title: Experiment 3 - CSE Department
+Topic: HTML5 Semantic Layout Elements
+
+1. Objective
+To structure a department webpage using meaningful HTML5 semantic tags instead of generic <div> containers.
+
+2. Key HTML Concepts Used
+- <header>: Contains the introductory department title and university name.
+- <nav>: Holds internal anchor links (#about, #notice) for page navigation.
+- <section>: Groups thematically related content ("About Department").
+- <article>: Represents self-contained news or announcements ("Latest News").
+- <aside>: Displays tangential/supplementary information (75% minimum attendance notice).
+- <footer>: Contains copyright information at the bottom of the page.
+
+3. Code Walkthrough
+- Defines a top banner in <header>, followed by a two-link <nav> bar.
+- Uses <section id="about"> for program details, <article id="notice"> for hackathon updates, <aside> for attendance rules, and <footer> for copyright.
+
+4. Output Summary
+Displays a well-structured semantic HTML5 department page that improves readability for both developers and assistive technologies.

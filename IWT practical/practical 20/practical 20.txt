@@ -1,0 +1,17 @@
+File: ques20.html
+Title: Experiment 20 - Chitkara College Website
+Topic: Browser Developer Tools Inspection & Layout Debugging
+
+1. Objective
+To create a clean, minimal college webpage suitable for inspecting DOM structure, CSS box model metrics, Flexbox alignment, and network image requests in Browser Developer Tools.
+
+2. Key HTML & CSS Concepts Used
+- Flexbox Navigation (<nav>): Uses display: flex and align-items: center on a crimson navigation bar (#b71c1c) with external and internal anchor links.
+- Centered Content Card (.card): Sets width: 300px, margin: 20px auto, padding: 15px, and a 1px solid border—ideal for inspecting padding, border, and margin layers in DevTools.
+- Responsive Image Sizing: Uses width: 100%, height: 160px, and object-fit: cover on the CSE Computer Lab photo.
+
+3. Code Walkthrough
+- Renders a top navigation bar with "Home" and "About" links, followed by a centered card displaying "Department of CSE" and a lab photograph.
+
+4. Output Summary
+Provides a clean, inspectable webpage layout for practicing element inspection, box model verification, and live CSS editing in browser DevTools.

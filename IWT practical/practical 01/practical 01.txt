@@ -1,0 +1,19 @@
+File: ques1.html
+Title: Experiment 1 - Client-Server HTTP Observation
+Topic: Client-Server Architecture & HTTP GET vs. POST Requests
+
+1. Objective
+To demonstrate how a web browser (client) communicates with a web server using HTTP GET and HTTP POST request methods.
+
+2. Key HTML Concepts Used
+- Hyperlink (<a>): Triggers an HTTP GET request when clicked, passing parameters in the URL and retrieving data from a server endpoint.
+- HTML Form (<form method="POST">): Submits user-entered data inside the HTTP request body rather than the URL.
+- Form Controls: Uses <label>, <input type="text" required>, and <button type="submit">.
+- target="_blank": Opens the server response in a new browser tab so it can be inspected in Browser Developer Tools (Network tab).
+
+3. Code Walkthrough
+- Section 1 (HTTP GET): Links to https://jsonplaceholder.typicode.com/posts/1 to fetch JSON post data via GET.
+- Section 2 (HTTP POST): Submits a form containing studentName ("Nihal Agarwal") to https://httpbin.org/post using method="POST", returning the echoed payload.
+
+4. Output Summary
+Displays two interactive sections allowing the user to trigger a GET request via a link and a POST request via a form submission.

@@ -1,0 +1,20 @@
+File: ques24.html
+Title: Experiment 24 - Chitkara Tech Fest 2026 (Mini Project)
+Topic: Complete Integrated Front-End Mini Project (HTML5 + CSS3 + Bootstrap 5)
+
+1. Objective
+To integrate semantic HTML5, custom CSS3 transitions, and Bootstrap 5 responsive components into a complete end-to-end event registration portal.
+
+2. Key HTML, CSS & Bootstrap Concepts Used
+- Bootstrap 5 Responsive Layout: Combines a collapsible dark navbar (.navbar-expand-md.navbar-dark.bg-dark), full-width crimson hero header (.bg-danger), two-column event grid (.col-md-6), and centered registration form card.
+- Custom CSS3 Enhancements: Adds smooth card hover elevation (.card:hover { transform: translateY(-5px); }) and uniform image cropping (object-fit: cover).
+- Performance & SEO: Includes meta description, viewport tag, WebP images with explicit dimensions and lazy loading, and HTML5 form validation (required on name and email).
+
+3. Code Walkthrough
+- Navbar: Links smoothly to #events and #register sections.
+- Events Section: Showcases "Coding Hackathon" and "Robotics Workshop" in responsive cards.
+- Register Section: Provides a validated Student Name and Email ID registration form.
+- Footer: Displays university copyright and GitHub Pages deployment note.
+
+4. Output Summary
+Delivers a complete, responsive, production-ready web portal combining all core concepts from the IWT practical syllabus.

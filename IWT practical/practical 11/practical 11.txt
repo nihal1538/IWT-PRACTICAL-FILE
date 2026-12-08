@@ -1,0 +1,19 @@
+File: ques11.html
+Title: Experiment 11 - CSS Types & Text Styling
+Topic: External, Internal, and Inline CSS Implementation & Typography Properties
+
+1. Objective
+To demonstrate the three ways of applying CSS (External, Internal, and Inline) alongside CSS typography, color formats, and sizing units.
+
+2. Key HTML & CSS Concepts Used
+- External CSS (<link rel="stylesheet">): Loaded via a data URI stylesheet to style body typography, #main-title (uppercase, letter-spacing, rem unit), and .intro-text (italic, line-height, underline) without needing an external file.
+- Internal CSS (<style>): Defines .box (using rgba() transparency, percentage width, and left border) and .highlight (font-weight: bold, word-spacing).
+- Inline CSS (style="..."): Directly styles a specific <p> element with green text, 18px font size, and right alignment.
+
+3. Code Walkthrough
+- Heading <h1> demonstrates ID styling and text transformation from External CSS.
+- First paragraph demonstrates class styling from External CSS.
+- Container <div> demonstrates Internal CSS box styling, containing one internally styled paragraph and one inline-styled paragraph.
+
+4. Output Summary
+Visually contrasts External, Internal, and Inline CSS rules while demonstrating key text and color properties.

@@ -1,0 +1,19 @@
+File: ques10.html
+Title: Experiment 10 - Accessible Student Portal - Chitkara University
+Topic: Web Accessibility (WCAG), ARIA Attributes & Keyboard Navigation
+
+1. Objective
+To enhance the Student Portal for users with disabilities by implementing WCAG accessibility practices, keyboard navigation aids, and ARIA roles.
+
+2. Key HTML & CSS Concepts Used
+- Skip Navigation Link (.skip-link): Hidden off-screen until focused via the Tab key, allowing keyboard/screen-reader users to bypass the navigation bar directly to #main-content.
+- High-Visibility Focus Indicators: Applies a 3px solid orange outline (:focus) on all links, inputs, selects, and buttons.
+- ARIA Landmarks & Attributes: Uses aria-label on <nav>, role="status" for live screen-reader announcements, aria-labelledby linking sections to headings, and aria-required="true" on mandatory inputs.
+- Accessible Forms & Media: Wraps form controls in <fieldset> and <legend>, pairs every input with a <label>, and provides descriptive alt text on the campus emblem image.
+
+3. Code Walkthrough
+- Starts with the skip link, followed by an accessible <header> and <nav>.
+- <main id="main-content"> contains a live status banner, Academic Overview section, and a fieldset-grouped Student Support Request form.
+
+4. Output Summary
+Produces a keyboard-navigable, screen-reader-friendly portal adhering to web accessibility standards.

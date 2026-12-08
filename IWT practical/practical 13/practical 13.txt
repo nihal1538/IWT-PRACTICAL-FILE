@@ -1,0 +1,21 @@
+File: ques13.html
+Title: Experiment 13 - CSS Box Model & Product Card
+Topic: CSS Box Model (Content, Padding, Border, Margin) and box-sizing
+
+1. Objective
+To apply the CSS Box Model to design a fixed-dimension e-commerce product card ("Arduino Uno Kit") using border-box sizing.
+
+2. Key HTML & CSS Concepts Used
+- Universal Box Sizing (* { box-sizing: border-box; }): Ensures padding and borders are included inside an element's declared width and height rather than expanding it.
+- Box Model Layers on .product-card:
+  - Content & Dimensions: width: 300px, height: 410px.
+  - Padding: 15px inner spacing between card border and content.
+  - Border: 2px solid #cccccc with border-radius: 8px.
+  - Margin: 20px auto for vertical spacing and horizontal centering.
+- Inner Element Spacing: Styles the product image, title, description, price (.price), and CTA button (.btn).
+
+3. Code Walkthrough
+- Centers a single .product-card on a light grey page (#f4f6f9), displaying a placeholder hardware image, "Arduino Uno Kit" title, description, ₹1,299 price tag, and "Buy Now" button.
+
+4. Output Summary
+Displays a cleanly proportioned, centered product card demonstrating exact control over padding, borders, margins, and box-sizing.
